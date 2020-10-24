@@ -9,3 +9,7 @@
 | setnote | \<user\> \<note\> | - |
 | notes | \<user\> | - |
 | delnote | \<user\> \<note id\> | - |
+
+Command arguments:
+- **<>**: required
+- **[]**: optional
