@@ -1,5 +1,3 @@
-# Moderation commands
-
 | Command | Arguments | Description/notes |
 | ------- | --------- | ----------------- |
 | warn | \<user\> \<reason\> | Will never be recorded as a strike |
