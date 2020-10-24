@@ -2,6 +2,7 @@
 
 **Commands**
 - [Moderation](https://github.com/HL-Resistance/suisei-mic/wiki/Moderation-commands)
+- [Staff](https://github.com/HL-Resistance/suisei-mic/wiki/Staff-commands)
 - [User](https://github.com/HL-Resistance/suisei-mic/wiki/User-commands)
 - [Developer](https://github.com/HL-Resistance/suisei-mic/wiki/Developer-commands)
 
