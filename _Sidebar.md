@@ -7,5 +7,6 @@
 - [Developer](https://github.com/HL-Resistance/suisei-mic/wiki/Developer-commands)
 
 **Setup**
+- [Config](https://github.com/HL-Resistance/suisei-mic/wiki/Config)
 - [Production](https://github.com/HL-Resistance/suisei-mic/wiki/Production-installation-guide)
 - [Development](https://github.com/HL-Resistance/suisei-mic/wiki/Development-installation-guide)
