@@ -1,3 +1,8 @@
+## General
+| Command | Arguments | Description/notes |
+| ------- | --------- | ----------------- |
+| settings | \<setting\> \[new value\] | If no new value is specified it will show the current value |
+
 ## Twitter
 | Command | Arguments | Description/notes |
 | ------- | --------- | ----------------- |
