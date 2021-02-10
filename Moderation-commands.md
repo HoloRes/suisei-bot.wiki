@@ -7,7 +7,7 @@
 | ban | \<user\> \<reason\> | Will always be recorded as strike |
 | strike | \<user\> \<reason\> | This will automatically apply the next strike tier to the user |
 | revoke | \<case id\> \<reason\> | Revoke a strike, will not undo the moderation action |
-| modlog | \<user\> | This will also show the total and active strikes |
+| modlogs | \<user\> | This will also show the total and active strikes |
 | note | \<user\> \[add/remove/list\] \[note/note id\] | If no action is in the message, it will default to list |
 
 Command arguments:
