@@ -1,7 +1,7 @@
 | Command | Arguments | Description/notes |
 | ------- | --------- | ----------------- |
 | warn | \<user\> \<reason\> | Will never be recorded as a strike |
-| mute |  \<user\> \<duration\> \<reason\> | Duration follows combined syntax: 1d, 1month, 1d7h |
+| mute |  \<user\> \<duration\> \<reason\> | Duration follows combined syntax: 1d, 1month, 1d7h<br/>Gets recorded as strike |
 | unmute | \<user\> \<reason\> | This will also revoke the strike |
 | kick | \<user> \<reason\> | Will always be recorded as strike |
 | ban | \<user\> \<reason\> | Will always be recorded as strike |
