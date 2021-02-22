@@ -6,6 +6,7 @@
 | kick | \<user> \<reason\> | Will always be recorded as strike |
 | ban | \<user\> \<reason\> | Will always be recorded as strike |
 | strike | \<user\> \<reason\> | This will automatically apply the next strike tier to the user |
+| tosviolation | \<user\> \<reason\> | This will use the TOS Violation severity system, so 2 strikes per violation. Will automatically ban if a person has one or more strikes. |
 | revoke | \<case id\> \<reason\> | Revoke a strike, will not undo the moderation action |
 | modlog | \<user\> | This will also show the total and active strikes |
 | note | \<user\> \[add/remove/list\] \[note/note id\] | If no action is in the message, it will default to list |
