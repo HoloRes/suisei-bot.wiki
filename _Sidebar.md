@@ -1,4 +1,5 @@
 [Wiki home](https://github.com/HL-Resistance/suisei-mic/wiki)
+[Changelog](https://github.com/HL-Resistance/suisei-mic/wiki/Changelog)
 
 **Commands**
 - [Moderation](https://github.com/HL-Resistance/suisei-mic/wiki/Moderation-commands)
