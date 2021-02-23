@@ -1,7 +1,10 @@
-## Current production version: `v2.0.0-dev3`
-- New command: hardmute
+## Current production version: `v2.0.0-dev4`
+- New command: massban
 
 ## Previous versions
+### `v2.0.0-dev3`
+- New command: hardmute
+
 ### `v2.0.0-dev2`
 - Notes and modlog now have pagination
 - Dates now get logged for moderation actions
