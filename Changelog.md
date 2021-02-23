@@ -1,4 +1,8 @@
-## Current production version: `v2.0.0-dev2`
+## Current production version: `v2.0.0-dev3`
+- New command: hardmute
+
+## Previous versions
+### `v2.0.0-dev2`
 - Notes and modlog now have pagination
 - Dates now get logged for moderation actions
 
@@ -6,6 +10,5 @@ Backend:
 - Promises have been reworked
 - Ignore Tweet deletions
 
-## Previous versions
 ### `v2.0.0-dev1`
-- New command: /tosviolation
+- New command: tosviolation
