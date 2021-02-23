@@ -1,7 +1,10 @@
-## Current production version: `v2.0.0-dev4`
-- New command: massban
+## Current production version: `v2.0.0-dev5`
+- New command: filterkick
 
 ## Previous versions
+### `v2.0.0-dev4`
+- New command: massban
+
 ### `v2.0.0-dev3`
 - New command: hardmute
 
