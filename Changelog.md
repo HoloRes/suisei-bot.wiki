@@ -1,7 +1,10 @@
-## Current production version: `v2.0.0-dev.6`
-- Use delimiter(`,`) in massban command
+## Current production version: `v2.0.0-dev.7`
+- Ignore leading spaces in command arguments
 
 ## Previous versions
+### `v2.0.0-dev.6`
+- Use delimiter(`,`) in massban command
+
 ### `v2.0.0-dev.5`
 - New command: filterkick
 
