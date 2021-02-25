@@ -1,5 +1,6 @@
 ## Current production version: `v2.0.0-dev.7`
 - Ignore leading spaces in command arguments
+- Don't question why I'm running dev versions in prod, sometimes even without properly testing it first.
 
 ## Previous versions
 ### `v2.0.0-dev.6`
