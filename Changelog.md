@@ -1,7 +1,10 @@
-## Current production version: `v2.0.0-dev.5`
-- New command: filterkick
+## Current production version: `v2.0.0-dev.6`
+- Use delimiter(`,`) in massban command
 
 ## Previous versions
+### `v2.0.0-dev.5`
+- New command: filterkick
+
 ### `v2.0.0-dev.4`
 - New command: massban
 
