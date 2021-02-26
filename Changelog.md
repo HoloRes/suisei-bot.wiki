@@ -1,8 +1,13 @@
-## Current production version: `v2.0.0-dev.7`
+## Current production version: `v2.0.0-dev.8`
+- New command: reason, command to update a reason for a case
+- New subcommand, note edit
+- Link shortening using markdown in modlog and note list commands
+
+## Previous versions
+### `v2.0.0-dev.7`
 - Ignore leading spaces in command arguments
 - Don't question why I'm running dev versions in prod, sometimes even without properly testing it first.
 
-## Previous versions
 ### `v2.0.0-dev.6`
 - Use delimiter(`,`) in massban command
 
