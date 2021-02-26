@@ -9,9 +9,10 @@
 | tosviolation | \<user\> \<reason\> | This will use the TOS Violation severity system, so 2 strikes per violation. Will automatically ban if a person has one or more strikes. |
 | filterkick | \<query\> | Kicks the first 25 members it finds with an username fully/partly matching the query |
 | massban | "\<reason\>" \<ids\> | Does as it says, massbans users. Reason must be in quotes |
+| reason | \<case id\> \<reason\> | Update moderation reason, does not send out DM |
 | revoke | \<case id\> \<reason\> | Revoke a strike, will not undo the moderation action |
 | modlog | \<user\> | This will also show the total and active strikes |
-| note | \<user\> \[add/remove/list\] \[note/note id\] | If no action is in the message, it will default to list |
+| note | \<user\> \[add/edit/remove/list\] \[note/note id\] \[note\] | If no action is in the message, it will default to list |
 
 Command arguments:
 - **<>**: required
