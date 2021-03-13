@@ -2,6 +2,7 @@
 - Auto locking of trivia channel
 - Add JService.io support
 - A lot of fixes
+- Lost count of version number, so this could be horribly wrong, but whatever
 
 ## Previous versions
 ### `v2.0.0-dev.22`
