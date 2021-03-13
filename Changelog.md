@@ -1,10 +1,15 @@
-## Current production version: `v2.0.0-dev.22`
+## Current production version: `v2.0.0-dev.56`
+- Auto locking of trivia channel
+- Add JService.io support
+- A lot of fixes
+
+## Previous versions
+### `v2.0.0-dev.22`
 - Trivia training features and fixes from `v2.0.0-dev.9` till this one.
 - New commands: `triviatrain`, `triviareload`, `triviaforcerestart`
 - New settings: `triviaTrainChannel`, `triviaChannel`
 - Added these because HoloRes has joined the `United Servers of Discord` Alliance
 
-## Previous versions
 ### `v2.0.0-dev.8`
 - New command: reason, command to update a reason for a case
 - New subcommand, note edit
