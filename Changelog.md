@@ -6,7 +6,7 @@
 - A ton of bugfixes
 - All features added in dev
 - Discord message preview
-- Delete YouTube streams after they are finished.
+- Delete YouTube streams from DB after they are finished.
 
 ### `2.0.0-dev.56`
 - Auto locking of trivia channel
