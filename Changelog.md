@@ -1,10 +1,15 @@
-## Current production version: `v2.0.0-dev.56`
+## Current production version: `2.0.0-pre.1`
+- A ton of bugfixes
+- All features added in dev
+- Discord message preview
+
+## Previous versions
+### `v2.0.0-dev.56`
 - Auto locking of trivia channel
 - Add JService.io support
 - A lot of fixes
 - Lost count of version number, so this could be horribly wrong, but whatever
 
-## Previous versions
 ### `v2.0.0-dev.22`
 - Trivia training features and fixes from `v2.0.0-dev.9` till this one.
 - New commands: `triviatrain`, `triviareload`, `triviaforcerestart`
