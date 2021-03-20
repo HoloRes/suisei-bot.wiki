@@ -1,7 +1,10 @@
-## Current production version: `2.0.0`
-- Same as `2.0.0-pre.1`
+## Current production version: `2.0.1`
+- Package updates
 
 ## Previous versions
+### `2.0.0`
+- Same as `2.0.0-pre.1`
+
 ### `2.0.0-pre.1`
 - A ton of bugfixes
 - All features added in dev
