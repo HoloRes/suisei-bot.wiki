@@ -1,7 +1,10 @@
-## Current production version: `2.0.1`
-- Package updates
+## Current production version: `2.1.0`
+- Silent banning (`/sban`)
+- User ID in message preview embed
 
 ## Previous versions
+### `2.0.1`
+- Package updates
 ### `2.0.0`
 - Same as `2.0.0-pre.1`
 
